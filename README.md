@@ -4,7 +4,7 @@ App web para organizar la cursada universitaria: materias, cronograma por unidad
 
 Es un único archivo HTML, sin framework, sin build y sin backend.
 
-**Demo en vivo:** https://TU\_USUARIO.github.io/studyboard/
+
 
 
 La demo carga datos de ejemplo la primera vez que se abre. Todo lo que se cargue después queda guardado solo en tu navegador.
